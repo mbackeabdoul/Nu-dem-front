@@ -1,12 +1,40 @@
-# React + Vite
+# Nu Dem — Front-end (Réservation de billets d'avion)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Interface web de **Nu Dem**, une application de recherche et de réservation de billets d'avion réalisée lors de mon stage chez **Volkeno (Dakar)**.
 
-Currently, two official plugins are available:
+> **API Back-end associée** : [Nu-dem-Back](https://github.com/mbackeabdoul/Nu-dem-Back)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Fonctionnalités
 
-## Expanding the ESLint configuration
+- **Recherche & réservation de vols** : sélection des aéroports, dates et passagers avec formulaires validés (`react-hook-form`, `react-select`).
+- **Génération du billet en PDF & QR code** : téléchargement du billet généré côté client (`jspdf`, `qrcode.react`).
+- **Authentification utilisateur** : inscription, connexion et contexte de session (`src/Auth`, `src/AuthContext.jsx`).
+- **Notifications & navigation fluide** : alertes instantanées (`react-hot-toast`, `react-toastify`) et routage React Router.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Stack technique
+
+- **Front-end** : React 19, Vite, Tailwind CSS 4, React Router 7
+- **Formulaires & API** : Axios, React Hook Form, React Select
+- **Billets & UI** : jsPDF, QR Code React, FontAwesome
+
+## Installation locale
+
+```bash
+git clone https://github.com/mbackeabdoul/Nu-dem-front.git
+cd Nu-dem-front
+npm install
+npm run dev
+```
+
+## Scripts
+
+```bash
+npm run dev       # Démarrage en développement
+npm run build     # Build de production (compatible Netlify via netlify.toml)
+npm run lint      # Vérification ESLint
+npm run preview   # Aperçu du build
+```
+
+## Auteur
+
+**Abdoul Khoudoss Mbacké** — [Portfolio](https://abdoulkhoudoss.netlify.app) · [LinkedIn](https://www.linkedin.com/in/abdou-khoudoss-mbacke-bb7746185/)
